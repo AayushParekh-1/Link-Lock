@@ -1,0 +1,4 @@
+secrets.h
+.env
+firebase_config.json
+__pycache__/
